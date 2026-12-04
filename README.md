@@ -1,7 +1,7 @@
 # Pause and Pour AI Pilot
 
 Name: [Jasmine Hicks ]  
-AI chat platform: [Microsoft Copilot]
+AI chat platform: [Microsoft  Copilot]
 
 ## The Three Test Cases
 
